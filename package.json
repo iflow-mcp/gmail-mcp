@@ -1,5 +1,5 @@
 {
-  "name": "@shinzolabs/gmail-mcp",
+  "name": "@iflow-mcp/gmail-mcp",
   "version": "1.7.4",
   "description": "Gmail MCP - Provides complete Gmail API access with file-based OAuth2 authentication",
   "type": "module",

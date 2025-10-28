@@ -1349,14 +1349,10 @@ const main = async () => {
     process.exit(0)
   }
 
-  // Stdio Server
+  // Stdio Server (Standard MCP Protocol)
   const stdioServer = createServer({})
   const transport = new StdioServerTransport()
   await stdioServer.connect(transport)
-
-  // Streamable HTTP Server
-  const { app } = createStatefulServer(createServer)
-  app.listen(PORT)
 }
 
 main()
